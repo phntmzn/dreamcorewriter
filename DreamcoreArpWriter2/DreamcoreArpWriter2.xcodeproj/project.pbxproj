@@ -1,0 +1,567 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		D09DBC0D2F6F698C004EEEB3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D09DBBF32F6F6987004EEEB3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D09DBBFA2F6F6987004EEEB3;
+			remoteInfo = DreamcoreArpWriter2;
+		};
+		D09DBC172F6F698C004EEEB3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D09DBBF32F6F6987004EEEB3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D09DBBFA2F6F6987004EEEB3;
+			remoteInfo = DreamcoreArpWriter2;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D09DBBFB2F6F6987004EEEB3 /* DreamcoreArpWriter2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DreamcoreArpWriter2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D09DBC0C2F6F698C004EEEB3 /* DreamcoreArpWriter2Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DreamcoreArpWriter2Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D09DBC162F6F698C004EEEB3 /* DreamcoreArpWriter2UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DreamcoreArpWriter2UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D09DBC2F2F6F69A9004EEEB3 /* DreamcoreArpWriter */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DreamcoreArpWriter;
+			sourceTree = "<group>";
+		};
+		D09DBC312F6F69A9004EEEB3 /* DreamcoreArpWriterTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DreamcoreArpWriterTests;
+			sourceTree = "<group>";
+		};
+		D09DBC342F6F69A9004EEEB3 /* DreamcoreArpWriterUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DreamcoreArpWriterUITests;
+			sourceTree = "<group>";
+		};
+		D09DBC382F6F69A9004EEEB3 /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		D09DBC3B2F6F69A9004EEEB3 /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D09DBC3D2F6F69A9004EEEB3 /* UI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UI;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D09DBBF82F6F6987004EEEB3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D09DBC092F6F698C004EEEB3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D09DBC132F6F698C004EEEB3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D09DBBF22F6F6987004EEEB3 = {
+			isa = PBXGroup;
+			children = (
+				D09DBBFC2F6F6987004EEEB3 /* Products */,
+				D09DBC2F2F6F69A9004EEEB3 /* DreamcoreArpWriter */,
+				D09DBC312F6F69A9004EEEB3 /* DreamcoreArpWriterTests */,
+				D09DBC342F6F69A9004EEEB3 /* DreamcoreArpWriterUITests */,
+				D09DBC382F6F69A9004EEEB3 /* Core */,
+				D09DBC3B2F6F69A9004EEEB3 /* Models */,
+				D09DBC3D2F6F69A9004EEEB3 /* UI */,
+			);
+			sourceTree = "<group>";
+		};
+		D09DBBFC2F6F6987004EEEB3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D09DBBFB2F6F6987004EEEB3 /* DreamcoreArpWriter2.app */,
+				D09DBC0C2F6F698C004EEEB3 /* DreamcoreArpWriter2Tests.xctest */,
+				D09DBC162F6F698C004EEEB3 /* DreamcoreArpWriter2UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D09DBBFA2F6F6987004EEEB3 /* DreamcoreArpWriter2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D09DBC202F6F698C004EEEB3 /* Build configuration list for PBXNativeTarget "DreamcoreArpWriter2" */;
+			buildPhases = (
+				D09DBBF72F6F6987004EEEB3 /* Sources */,
+				D09DBBF82F6F6987004EEEB3 /* Frameworks */,
+				D09DBBF92F6F6987004EEEB3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D09DBC2F2F6F69A9004EEEB3 /* DreamcoreArpWriter */,
+				D09DBC382F6F69A9004EEEB3 /* Core */,
+				D09DBC3B2F6F69A9004EEEB3 /* Models */,
+				D09DBC3D2F6F69A9004EEEB3 /* UI */,
+			);
+			name = DreamcoreArpWriter2;
+			packageProductDependencies = (
+			);
+			productName = DreamcoreArpWriter2;
+			productReference = D09DBBFB2F6F6987004EEEB3 /* DreamcoreArpWriter2.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D09DBC0B2F6F698C004EEEB3 /* DreamcoreArpWriter2Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D09DBC232F6F698C004EEEB3 /* Build configuration list for PBXNativeTarget "DreamcoreArpWriter2Tests" */;
+			buildPhases = (
+				D09DBC082F6F698C004EEEB3 /* Sources */,
+				D09DBC092F6F698C004EEEB3 /* Frameworks */,
+				D09DBC0A2F6F698C004EEEB3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D09DBC0E2F6F698C004EEEB3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D09DBC312F6F69A9004EEEB3 /* DreamcoreArpWriterTests */,
+			);
+			name = DreamcoreArpWriter2Tests;
+			packageProductDependencies = (
+			);
+			productName = DreamcoreArpWriter2Tests;
+			productReference = D09DBC0C2F6F698C004EEEB3 /* DreamcoreArpWriter2Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D09DBC152F6F698C004EEEB3 /* DreamcoreArpWriter2UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D09DBC262F6F698C004EEEB3 /* Build configuration list for PBXNativeTarget "DreamcoreArpWriter2UITests" */;
+			buildPhases = (
+				D09DBC122F6F698C004EEEB3 /* Sources */,
+				D09DBC132F6F698C004EEEB3 /* Frameworks */,
+				D09DBC142F6F698C004EEEB3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D09DBC182F6F698C004EEEB3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D09DBC342F6F69A9004EEEB3 /* DreamcoreArpWriterUITests */,
+			);
+			name = DreamcoreArpWriter2UITests;
+			packageProductDependencies = (
+			);
+			productName = DreamcoreArpWriter2UITests;
+			productReference = D09DBC162F6F698C004EEEB3 /* DreamcoreArpWriter2UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D09DBBF32F6F6987004EEEB3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					D09DBBFA2F6F6987004EEEB3 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					D09DBC0B2F6F698C004EEEB3 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = D09DBBFA2F6F6987004EEEB3;
+					};
+					D09DBC152F6F698C004EEEB3 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = D09DBBFA2F6F6987004EEEB3;
+					};
+				};
+			};
+			buildConfigurationList = D09DBBF62F6F6987004EEEB3 /* Build configuration list for PBXProject "DreamcoreArpWriter2" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D09DBBF22F6F6987004EEEB3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D09DBBFC2F6F6987004EEEB3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D09DBBFA2F6F6987004EEEB3 /* DreamcoreArpWriter2 */,
+				D09DBC0B2F6F698C004EEEB3 /* DreamcoreArpWriter2Tests */,
+				D09DBC152F6F698C004EEEB3 /* DreamcoreArpWriter2UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D09DBBF92F6F6987004EEEB3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D09DBC0A2F6F698C004EEEB3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D09DBC142F6F698C004EEEB3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D09DBBF72F6F6987004EEEB3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D09DBC082F6F698C004EEEB3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D09DBC122F6F698C004EEEB3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D09DBC0E2F6F698C004EEEB3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D09DBBFA2F6F6987004EEEB3 /* DreamcoreArpWriter2 */;
+			targetProxy = D09DBC0D2F6F698C004EEEB3 /* PBXContainerItemProxy */;
+		};
+		D09DBC182F6F698C004EEEB3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D09DBBFA2F6F6987004EEEB3 /* DreamcoreArpWriter2 */;
+			targetProxy = D09DBC172F6F698C004EEEB3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D09DBC1E2F6F698C004EEEB3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D09DBC1F2F6F698C004EEEB3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D09DBC212F6F698C004EEEB3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DreamcoreArpWriter/DreamcoreArpWriter.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"DreamcoreArpWriter/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nonapplicable.DreamcoreArpWriter2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D09DBC222F6F698C004EEEB3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DreamcoreArpWriter/DreamcoreArpWriter.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"DreamcoreArpWriter/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nonapplicable.DreamcoreArpWriter2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D09DBC242F6F698C004EEEB3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nonapplicable.DreamcoreArpWriter2Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DreamcoreArpWriter2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DreamcoreArpWriter2";
+			};
+			name = Debug;
+		};
+		D09DBC252F6F698C004EEEB3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nonapplicable.DreamcoreArpWriter2Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DreamcoreArpWriter2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DreamcoreArpWriter2";
+			};
+			name = Release;
+		};
+		D09DBC272F6F698C004EEEB3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nonapplicable.DreamcoreArpWriter2UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = DreamcoreArpWriter2;
+			};
+			name = Debug;
+		};
+		D09DBC282F6F698C004EEEB3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nonapplicable.DreamcoreArpWriter2UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = DreamcoreArpWriter2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D09DBBF62F6F6987004EEEB3 /* Build configuration list for PBXProject "DreamcoreArpWriter2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D09DBC1E2F6F698C004EEEB3 /* Debug */,
+				D09DBC1F2F6F698C004EEEB3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D09DBC202F6F698C004EEEB3 /* Build configuration list for PBXNativeTarget "DreamcoreArpWriter2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D09DBC212F6F698C004EEEB3 /* Debug */,
+				D09DBC222F6F698C004EEEB3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D09DBC232F6F698C004EEEB3 /* Build configuration list for PBXNativeTarget "DreamcoreArpWriter2Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D09DBC242F6F698C004EEEB3 /* Debug */,
+				D09DBC252F6F698C004EEEB3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D09DBC262F6F698C004EEEB3 /* Build configuration list for PBXNativeTarget "DreamcoreArpWriter2UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D09DBC272F6F698C004EEEB3 /* Debug */,
+				D09DBC282F6F698C004EEEB3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D09DBBF32F6F6987004EEEB3 /* Project object */;
+}
